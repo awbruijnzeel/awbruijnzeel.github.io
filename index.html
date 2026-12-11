@@ -82,6 +82,31 @@
     color: var(--muted);
     font-size: 0.88rem;
   }
+  .logos {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    margin-top: 1.25rem;
+  }
+  .logos a {
+    display: flex;
+    align-items: center;
+    height: 3.5rem;
+    padding: 0.5rem 0.75rem;
+    background: #fff;
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  .logos a.sq { padding: 0; }
+  .logos a:hover, .logos a:focus-visible { border-color: var(--accent); }
+  .logos img {
+    display: block;
+    height: 100%;
+    width: auto;
+    max-width: 11rem;
+  }
 </style>
 </head>
 <body>
@@ -98,6 +123,11 @@
     <li>PhD, Neuropharmacology <span>· Utrecht University, The Netherlands</span></li>
     <li>MSc, Animal Science <span>· Wageningen University, The Netherlands</span></li>
   </ul>
+  <div class="logos">
+    <a class="sq" href="https://www.scripps.edu/"><img src="https://www.scripps.edu/wp-content/uploads/2026/07/scripps-research-logo-square-1024x1024-1.jpg" alt="Scripps Research"></a>
+    <a href="https://www.uu.nl/en"><img src="https://www.uu.nl/themes/custom/corp/src/images/uu-logo-en.svg" alt="Utrecht University"></a>
+    <a href="https://www.wur.nl/en.htm"><img src="https://www.wur.nl/wurds/images/logos/Wageningen-Universiteit-en-Research.svg" alt="Wageningen University &amp; Research"></a>
+  </div>
 
   <h2>Links</h2>
   <ul class="links">
