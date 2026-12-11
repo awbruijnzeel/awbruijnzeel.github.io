@@ -82,31 +82,33 @@
     color: var(--muted);
     font-size: 0.88rem;
   }
-  .logos {
+  .training li {
     display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.75rem;
-    margin-top: 1.25rem;
+    align-items: flex-start;
+    gap: 0.9rem;
+    margin: 0 0 1.1rem;
+    line-height: 1.4;
   }
-  .logos a {
+  .training .mark {
+    flex: none;
     display: flex;
     align-items: center;
-    height: 3.5rem;
-    padding: 0.5rem 0.75rem;
+    justify-content: center;
+    width: 3rem;
+    height: 3rem;
+    padding: 0.3rem;
     background: #fff;
     border: 1px solid var(--rule);
     border-radius: 6px;
-    overflow: hidden;
   }
-  .logos a.sq { padding: 0; }
-  .logos a:hover, .logos a:focus-visible { border-color: var(--accent); }
-  .logos img {
+  .training .mark img {
     display: block;
+    width: 100%;
     height: 100%;
-    width: auto;
-    max-width: 11rem;
+    object-fit: contain;
   }
+  .training .inst { font-weight: 600; color: var(--text); }
+  .training .meta { color: var(--muted); font-size: 0.9rem; }
 </style>
 </head>
 <body>
@@ -118,16 +120,32 @@
   <p>Much of our work looks at how brain stress systems drive withdrawal and relapse.</p>
 
   <h2>Training</h2>
-  <ul>
-    <li>Postdoc, Neuropharmacology <span>· The Scripps Research Institute, United States</span></li>
-    <li>PhD, Neuropharmacology <span>· Utrecht University, The Netherlands</span></li>
-    <li>MSc, Animal Science <span>· Wageningen University, The Netherlands</span></li>
+  <ul class="training">
+    <li>
+      <a class="mark" href="https://www.scripps.edu/"><img src="https://www.scripps.edu/wp-content/uploads/2026/11/cropped-scripps-site-icon-transparent-512-192x192.png" alt=""></a>
+      <div>
+        <a class="inst" href="https://www.scripps.edu/">Scripps Research</a>
+        <div>Postdoc, Neuropharmacology</div>
+        <div class="meta">United States</div>
+      </div>
+    </li>
+    <li>
+      <a class="mark" href="https://www.uu.nl/en"><img src="https://www.uu.nl/themes/custom/corp/src/images/favicons/apple-touch-icon.png" alt=""></a>
+      <div>
+        <a class="inst" href="https://www.uu.nl/en">Utrecht University</a>
+        <div>PhD, Neuropharmacology</div>
+        <div class="meta">The Netherlands</div>
+      </div>
+    </li>
+    <li>
+      <a class="mark" href="https://www.wur.nl/en.htm"><img src="https://www.wur.nl/wurds/favicon/WUR_favicon_180x180px_2025.png" alt=""></a>
+      <div>
+        <a class="inst" href="https://www.wur.nl/en.htm">Wageningen University &amp; Research</a>
+        <div>MSc, Animal Science</div>
+        <div class="meta">The Netherlands</div>
+      </div>
+    </li>
   </ul>
-  <div class="logos">
-    <a class="sq" href="https://www.scripps.edu/"><img src="https://www.scripps.edu/wp-content/uploads/2026/07/scripps-research-logo-square-1024x1024-1.jpg" alt="Scripps Research"></a>
-    <a href="https://www.uu.nl/en"><img src="https://www.uu.nl/themes/custom/corp/src/images/uu-logo-en.svg" alt="Utrecht University"></a>
-    <a href="https://www.wur.nl/en.htm"><img src="https://www.wur.nl/wurds/images/logos/Wageningen-Universiteit-en-Research.svg" alt="Wageningen University &amp; Research"></a>
-  </div>
 
   <h2>Links</h2>
   <ul class="links">
